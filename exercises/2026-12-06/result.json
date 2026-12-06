@@ -1,0 +1,26 @@
+{
+  "project": "research-search",
+  "date_utc": "2026-12-06",
+  "executed_at_utc": "2026-12-06T20:37:54.865157+00:00",
+  "data_kind": "fictional/synthetic",
+  "execution_method": "Python script",
+  "seed": 20261206,
+  "input": {
+    "query": "graph route"
+  },
+  "output": {
+    "results": [
+      {
+        "title": "Graph route planning",
+        "text": "Shortest path algorithms Dijkstra and breadth first search find routes through graph obstacles.",
+        "score": 0.5098,
+        "matched_terms": [
+          "graph",
+          "route"
+        ]
+      }
+    ],
+    "method": "TF-IDF cosine similarity; lexical retrieval, not an LLM"
+  },
+  "completed": true
+}
